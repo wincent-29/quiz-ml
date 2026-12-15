@@ -1,0 +1,15 @@
+# hasil lokal, dibuat ulang saat notebook dijalankan
+mlruns/
+wandb/
+artifacts/
+data/
+__pycache__/
+.ipynb_checkpoints/
+
+# environment dan rahasia
+venv/
+.env
+
+# hasil docker save / zip untuk FTP
+*.tar
+*.zip
