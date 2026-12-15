@@ -1,4 +1,4 @@
 *
 !app.py
 !requirements.txt
-!iris_rf.joblib
+!digits_knn.joblib
